@@ -152,9 +152,6 @@ npx @11ty/import jsonfeed https://www.manton.org/feed.json
 ```sh
 # Import Atom feed posts
 npx @11ty/import atom https://www.11ty.dev/blog/feed.xml
-
-# Import GitHub releases (via Atom)
-npx @11ty/import atom https://github.com/11ty/eleventy/releases.atom
 ```
 
 #### RSS Feeds
