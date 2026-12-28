@@ -215,8 +215,8 @@ class MarkdownToHtml {
 	}
 
 	static hasAttribute(node, attrName, attrValueMatch) {
-		if(node._attrKeys?.includes(`|${attrName}`)) {
-			let attrValue = node._attrsByQName?.[attrName]?.data;
+		if(node.hasAttribute(attrName)) {
+			let attrValue = node.getAttribute(attrName);
 			// [class] is special, space separated values
 			if(attrName === "class") {
 				return attrValue.split(" ").find(entry => {
@@ -258,8 +258,8 @@ class MarkdownToHtml {
 				}
 
 				if(node.localName === "svg") {
-					let iconName = node._attrsByQName?.["data-icon"]?.data;
-					let iconPrefix = node._attrsByQName?.["data-prefix"]?.data;
+					let iconName = node.getAttribute("data-icon");
+					let iconPrefix = node.getAttribute("data-prefix");
 
 					if(MarkdownToHtml.hasClass(node, "svg-inline--fa") && iconName && iconPrefix) {
 						return `<i class="${iconPrefix} fa-${iconName}"></i>`
