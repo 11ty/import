@@ -11,7 +11,8 @@ jobs:
         os: ["ubuntu-latest", "windows-latest"]
         node: ["22", "24", "26"]
         include:
-          - os: "macos-latest"
+          # - os: "macos-latest"
+          - os: "macos-26-intel"
             node: "26"
     name: Node.js ${{ matrix.node }} on ${{ matrix.os }}
     steps:

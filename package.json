@@ -27,10 +27,10 @@
 		"type": "opencollective",
 		"url": "https://opencollective.com/11ty"
 	},
-	"author": "Zach Leatherman <zachleatherman@gmail.com> (https://zachleat.com/)",
+	"author": "Zach Leatherman (https://zachleat.com/)",
 	"repository": {
 		"type": "git",
-		"url": "git://github.com/11ty/import.git"
+		"url": "git+https://github.com/11ty/import.git"
 	},
 	"bugs": "https://github.com/11ty/import/issues",
 	"homepage": "https://www.11ty.dev/",
